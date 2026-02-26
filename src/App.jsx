@@ -84,8 +84,8 @@ const CREATOR = {
   reviews: "125+",
   bio: "Hi, I'm byexosi — a content creator on TikTok and Instagram, focused on PC setups and unboxings. I share clean, aesthetic videos of my desk, gear, and upgrades — everything from peripherals to full setup vibes.",
   socials: [
-    { name: "TikTok", icon: "TT", url: "https://tiktok.com/@byexosi", handle: "@byexosi", followers: "17.1K", extra: "1.1M likes" },
-    { name: "Instagram", icon: "IG", url: "https://instagram.com/byex0si", handle: "@byex0si", followers: "6.8K", extra: "796K reached" },
+    { name: "TikTok", icon: "TT", url: "https://tiktok.com/@byexosi", handle: "@byexosi", followers: "17.3K", extra: "1.1M likes" },
+    { name: "Instagram", icon: "IG", url: "https://instagram.com/byex0si", handle: "@byex0si", followers: "7K", extra: "796K reached" },
     { name: "Email", icon: "Mail", url: "mailto:marketing@byexosi.com", handle: "marketing@byexosi.com" },
     { name: "Discord", icon: "Discord", url: "https://discord.gg/RyrkkjTUdC", handle: "Community" },
   ],
@@ -691,7 +691,7 @@ function ContactSection() {
         </div>
         <div style={{ display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:8,marginBottom:12 }}>
           <StatBox label="Views" value="1.88M" icon={<I.Eye />} />
-          <StatBox label="Reached" value="796K" sub="+106.6%" icon={<I.Users />} />
+          <StatBox label="Reached" value="1.2M" sub="+106.6%" icon={<I.Users />} />
           <StatBox label="Link Taps" value="716" sub="+32.3%" icon={<I.Ext />} />
         </div>
         <div style={{ display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:12 }}>
