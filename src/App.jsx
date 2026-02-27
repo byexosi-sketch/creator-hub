@@ -396,9 +396,9 @@ function Profile({ dark }) {
 
       {/* Stats Row */}
       <div style={{ display:"flex",justifyContent:"center",gap:28,marginBottom:20,padding:"16px 0",borderTop:"1px solid var(--bdL)",borderBottom:"1px solid var(--bdL)" }}>
-        <AnimStat value={17000} label="TikTok" delay={200} icon={<I.Users />} />
-        <AnimStat value={6700} label="Instagram" delay={400} icon={<I.Users />} />
-        <AnimStat value={1100000} label="TikTok Likes" delay={600} icon={<I.Heart />} />
+        <AnimStat value={17300} label="TikTok" delay={200} icon={<I.Users />} />
+        <AnimStat value={7000} label="Instagram" delay={400} icon={<I.Users />} />
+        <AnimStat value={1200000} label="TikTok Likes" delay={600} icon={<I.Heart />} />
       </div>
 
       {/* Social Buttons */}
