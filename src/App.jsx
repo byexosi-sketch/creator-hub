@@ -84,8 +84,8 @@ const CREATOR = {
   reviews: "125+",
   bio: "Hi, I'm byexosi — a content creator on TikTok and Instagram, focused on PC setups and unboxings. I share clean, aesthetic videos of my desk, gear, and upgrades — everything from peripherals to full setup vibes.",
   socials: [
-    { name: "TikTok", icon: "TT", url: "https://tiktok.com/@byexosi", handle: "@byexosi", followers: "17.3K", extra: "1.1M likes" },
-    { name: "Instagram", icon: "IG", url: "https://instagram.com/byex0si", handle: "@byex0si", followers: "7K", extra: "796K reached" },
+    { name: "TikTok", icon: "TT", url: "https://tiktok.com/@byexosi", handle: "@byexosi", followers: "17.6K", extra: "1.2M likes" },
+    { name: "Instagram", icon: "IG", url: "https://instagram.com/byex0si", handle: "@byex0si", followers: "7.3K", extra: "796K reached" },
     { name: "Email", icon: "Mail", url: "mailto:marketing@byexosi.com", handle: "marketing@byexosi.com" },
     { name: "Discord", icon: "Discord", url: "https://discord.gg/RyrkkjTUdC", handle: "Community" },
   ],
